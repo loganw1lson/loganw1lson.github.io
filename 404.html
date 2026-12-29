@@ -10,11 +10,11 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
-<script>try{if(localStorage.getItem('motion')==='on')document.documentElement.className='move'}catch(e){}</script>
+<script>document.documentElement.className='js'</script>
 </head>
 <body class="in">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="nav light" aria-label="Main"><a href="index.html">Logan Wilson</a><div><a href="index.html#work">Work</a><a href="about.html">About</a><a href="#contact">Contact</a></div></nav>
+<nav class="nav light" aria-label="Main"><a href="index.html">Logan Wilson</a><div><details class="drop"><summary>Work</summary><div class="panel"><div><a href="seawolves.html">Seattle Seawolves</a><a href="arbor-eyecare.html">Arbor Eyecare</a><a href="lewis-builders.html">Lewis Builders</a><a href="california-legion.html">California Legion</a><a href="rides-to-remember.html">Rides to Remember</a><a href="willow-tv.html">Willow TV</a><a href="rp-strength.html">RP Strength</a><a href="skimlite.html">Skimlite</a></div></div></details><a href="about.html">About</a><a href="#contact">Contact</a></div></nav>
 <main id="main">
 <section class="light top"><h1>That page isn't here</h1><p class="lead"><a href="/">Go to the home page</a></p></section>
 </main>
@@ -23,6 +23,6 @@
 <div class="acts"><a class="btn y" href="mailto:logan@joecode.com">logan@joecode.com</a><a class="btn o" href="https://www.linkedin.com/in/loganaubrey/">LinkedIn</a></div>
 <p class="label">Logan Wilson, Issaquah, Washington</p>
 </footer>
-<script src="js/site.js" defer></script>
+<script src="js/site.js" defer onerror="document.documentElement.className=''"></script>
 </body>
 </html>
