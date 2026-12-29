@@ -10,6 +10,8 @@
   });
   // things rise in once, as they reach the screen
   var seen=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');seen.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  var kit=new IntersectionObserver(function(es){es.forEach(function(e){if(e.intersectionRatio>=.45)e.target.parentNode.classList.add('go');else if(!e.isIntersecting)e.target.parentNode.classList.remove('go')})},{threshold:[0,.45]});
+  document.querySelectorAll('.asm .sk').forEach(function(e){kit.observe(e)});
   document.querySelectorAll('.rv').forEach(function(e){var k=[].indexOf.call(e.parentNode.children,e);if(e.matches('.box,.client'))e.style.setProperty('--w',(k%5)*.09+'s');seen.observe(e)});
   // numbers count up from 0
   var cnt=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cnt.unobserve(e.target);
